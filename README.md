@@ -7,7 +7,9 @@
 A reusable product photo prompt formula: one fill-in template that locks
 background, angle, lens, and lighting so every shot in a set matches, plus a
 worked example and a short negative prompt. Swap only the product,
-background, and scale prop between shots.
+background, and scale prop between shots. Version two adds product size,
+a three-shot set, glass and metal hot-spot handling, and one focal test:
+the label must stay readable at thumbnail size.
 
 ## Run
 
@@ -16,3 +18,5 @@ python3 main.py
 ```
 
 Writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` (or `/output` by default).
+The program asserts the 780 character and 120 word gates and the
+thumbnail label test before writing.
